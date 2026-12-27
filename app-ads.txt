@@ -1,5 +1,4 @@
 google.com, pub-8391841024876298, DIRECT, f08c47fec0942fa0
-ironsrc.com, 712895, DIRECT, 79929e88b2ba73bc
 improvedigital.com, 2297, RESELLER
 improvedigital.com, 2464, RESELLER
 odeeo.io, 118848844, RESELLER, 36cfd73091d5c3fc
